@@ -1,17 +1,30 @@
-# test_app
+# Movie App
 
-A new Flutter project.
+Aplikasi film sederhana dengan Flutter. Tugas Bootcamp BTNG25.
 
-## Getting Started
+## Isi aplikasi
 
-This project is a starting point for a Flutter application.
+- **Home**: daftar film beserta posternya.
+- **Detail**: rating, tahun rilis, durasi, genre, sinopsis, dan ulasan film yang dipilih.
 
-A few resources to get you started if this is your first Flutter project:
+Data film masih contoh dan ditulis langsung di kode, tanpa API.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Menjalankan
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Perlu Flutter dengan Dart 3.13.4 atau lebih baru.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Struktur
+
+```
+lib/
+  main.dart         titik awal aplikasi dan tema
+  home_page.dart    halaman Home dan data film
+  detail_page.dart  halaman Detail
+  models/           Movie, Genre, Cast, Review
+assets/             gambar film dan font Poppins
+```
